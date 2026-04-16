@@ -19,4 +19,15 @@
 3. Run on XAMPP (localhost)
 
 ## 📸 Screenshots
-(Add screenshots here)
+
+### 🔐 Login Page
+![Login](screenshots/user-login.png)
+
+### 🏠 User Dashboard
+![Dashboard](screenshots/user-dashboard.png)
+
+### 👨‍⚕️ Admin Panel
+![Admin](screenshots/admin-dashboard.png)
+
+### 📅 Appointment
+![Appointment](screenshots/user-appointment.png)
