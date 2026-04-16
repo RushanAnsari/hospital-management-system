@@ -21,13 +21,13 @@
 ## 📸 Screenshots
 
 ### 🔐 Login Page
-![Login](screenshots/user-login.png)
+![Login](screenshot/user-login.png)
 
 ### 🏠 User Dashboard
-![Dashboard](screenshots/user-dashboard.png)
+![Dashboard](screenshot/user-dashboard.png)
 
 ### 👨‍⚕️ Admin Panel
-![Admin](screenshots/admin-dashboard.png)
+![Admin](screenshot/admin-dashboard.png)
 
 ### 📅 Appointment
-![Appointment](screenshots/user-appointment.png)
+![Appointment](screenshot/user-appointment.png)
