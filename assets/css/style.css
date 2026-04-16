@@ -1,0 +1,23 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    min-height: 100vh;
+    padding-top: 50px;
+}
+.card {
+    border-radius: 15px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+label{
+    font-weight: 600;
+    margin-bottom: 5px;
+}
